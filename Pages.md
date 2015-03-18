@@ -1,0 +1,72 @@
+# Pages
+
+**Home Page**
+   * Featured and Recommended Users
+   * Popular Users
+   * Recently Listened To
+      * User Tracking (UUID, Persistent Cookies, IP Address, etc…), Recommendation System, etc.
+
+**Search** 
+* Centered on navbar, available on every page
+* Search for users, user type (e.g. artist, engineer, record label, etc…), genre, location, song, video, photos, and lyrics
+* Auto-suggest, Auto-complete, and Auto-results / Instant Display
+
+**Sign Up**
+* Social Login: Google, Facebook, Twitter, and Soundcloud via Third Party Authentication Service.
+
+* Email:
+      * Email Address
+      * Name
+      * Password
+      * Account Name / Username
+      * Account Type:
+         * Music: Artist, Engineer, Producer, Songwriter, Record Label
+         * Community: Fan
+
+**Sign In**
+   * Overlay, Dropdown, or Sign In Page for users to sign in
+
+**About Page**
+   * Tagline explaining Marid
+   * Team Details
+      * Founder Names, Emails, Images, and Links to Social Networks
+      * Community Manager Names, Emails, Images, and Links to Social Networks
+      * Partner Details with logos that link to their blogs/websites
+
+**User Profile / Portfolio Page**
+   * Music Account (artists, engineers, producers, and songwriters)
+      * Bio
+      * Profile link (marid.co/unique)
+      * Account Photo / Avatar
+      * Upload and Showcase Music, Videos, and Photos.
+      * Location
+      * Display Lyrics and Annotate/Explain Them (Rap Genius API?)
+      * Link to Social Accounts (share content to other accounts)
+
+   * Record Label Account (also considered a Music Account)
+      * Bio / Label History
+      * Profile link (marid.co/unique)
+      * Account Photo / Avatar
+      * Upload and Showcase Music, Videos, and Photos.
+      * Location
+      * Roster (link Marid member’s profiles who are on the record label’s roster, to the Record Label account)
+      * Link to Social Accounts (share content to other accounts)
+
+   * Fan Account
+      * Bio
+      * Profile link (marid.co/unique)
+      * Account Photo / Avatar
+      * Location
+      * Link to Social Accounts (share content to other accounts)
+      * “Favorite” a user: publicly accessible via your profile
+      * “Watch” a user: not public, but you’ll be able to receive updates on them
+      * “Rate” a user: rate musicians… and being user curated, musicians have the chance to move up and become featured on the home page
+      * “Recommend” a user: recommend one user to another - for example, if you believe an artist and producer would be a great match for collaboration - you can recommend them
+
+_*Marid will not have following/follower counts on profiles; however, users are able to communicate with each other internally.*_
+
+**Settings Page**
+   * Add/Edit Avatar, Username, Email, Password, Name, Bio, Account Type, Location, etc...
+   * Adjust Notification Settings
+   * Adjust Profile Design
+   * Add/Edit Connected Services (Google, Twitter, Soundcloud, YouTube, Vimeo, and Facebook)
