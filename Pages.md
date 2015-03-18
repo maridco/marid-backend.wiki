@@ -4,6 +4,7 @@
    * Featured and Recommended Users
    * Popular Users
    * Recently Listened To
+      * Filter by User Type: All, Artist, Engineer, Producer, Songwriter
       * User Tracking (UUID, Persistent Cookies, IP Address, etc…), Recommendation System, etc.
 
 **Search** 
