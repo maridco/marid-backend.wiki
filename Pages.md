@@ -8,11 +8,11 @@
 
 **Search** 
 * Centered on navbar, available on every page
-* Search for users, user type (e.g. artist, engineer, record label, etc…), genre, location, song, video, photos, and lyrics
+* Search for users, user type (e.g. artist, engineer, producer, songwriter, record label), genre, location, song, video, photos, and lyrics
 * Auto-suggest, Auto-complete, and Auto-results / Instant Display
 
 **Sign Up**
-* Social Login: Google, Facebook, Twitter, and Soundcloud via Third Party Authentication Service.
+* Social Login: Google, Facebook, Twitter, and Soundcloud via Third-Party Authentication Service.
 
 * Email:
       * Email Address
@@ -27,7 +27,10 @@
    * Overlay, Dropdown, or Sign In Page for users to sign in
 
 **Notifications**
-   * Notifications Dropdown attached to Header Navbar.
+   * Notifications Dropdown attached to Header Navbar (bell icon). Allows users to quickly view their most recent notifications.
+
+**Messages**
+   * Messaging comes in the form of a dropdown and is attached to the Header Navbar (inbox icon). This feature is similar to an instant messaging platform and it feels just like a mobile app; users are able to quickly message each other, send files, and have group chats.
 
 **About Page**
    * Tagline explaining Marid
@@ -66,7 +69,7 @@
       * “Rate” a user: rate musicians… and being user curated, musicians have the chance to move up and become featured on the home page
       * “Recommend” a user: recommend one user to another - for example, if you believe an artist and producer would be a great match for collaboration - you can recommend them
 
-_*Marid will not have following/follower counts on profiles; however, users are able to communicate with each other internally.*_
+_*Marid will not have public following/follower counts on profiles; however, users are able to communicate with each other internally.*_
 
 **Settings Page**
    * Add/Edit Avatar, Username, Email, Password, Name, Bio, Account Type, Location, etc...
