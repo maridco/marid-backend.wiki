@@ -46,6 +46,7 @@
    * Users can view their connections (friends) list, view some details about their connections, and quickly contact them.
 
 **Groups Page**
+   * Users can create a band and invite their band members via the Groups page. Additionally, users can create a group to collaborate among each other on each of their projects.
 
 **Settings Page**
    * Add/Edit Avatar, Username, Email, Password, Name, Bio, Account Type, Location, etc...
