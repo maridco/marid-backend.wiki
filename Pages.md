@@ -34,7 +34,7 @@
    * Messaging comes in the form of a dropdown and is attached to the Header Navbar (inbox icon). This feature is similar to an instant messaging platform and it feels just like a mobile app; users are able to quickly message each other, send files, and have group chats.
 
 **Dashboard Page**
-   * Dashboard Page provides users with insights regarding their content. This dashboard allows users to view those stats in-depth, for example: where, what, when, why, and who is viewing your work. Utilizing D3.js visualizations, users can interact with the map and their data, selecting by country and even zooming in on state/province levels on the map - breaking down the areas in the world that love your work the most.
+   * Dashboard Page provides users with insights regarding their content via our Analytics System. This dashboard allows users to view those stats in-depth, for example: where, what, when, why, and who is viewing your work. Utilizing D3.js visualizations, users can interact with the map and their data, selecting by country and even zooming in on state/province levels on the map - breaking down the areas in the world that love your work the most.
 
 **Upload Page**
    * Users can simply drag and drop files to this page and they'll be uploaded to their account. From there, users can pick which files are publicly displayed on their profile and which are kept private.
