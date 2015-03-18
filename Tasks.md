@@ -15,6 +15,7 @@
 - [ ] Connections Page
 - [ ] Playlists Page / Feature
 - [ ] Groups Page
+- [ ] Add Flags to Location on Settings Page
 - [ ] Fix Margin Issue on Home Page
 - [x] Home Page
 - [x] Profile Page (Albums / Songs / Photos / Videos)
