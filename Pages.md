@@ -37,6 +37,7 @@
    * Dashboard Page provides users with insights regarding their content. This dashboard allows users to view those stats in-depth, for example: where, what, when, why, and who is viewing your work. Utilizing D3.js visualizations, users can interact with the map and their data, selecting by country and even zooming in on state/province levels on the map - breaking down the areas in the world that love your work the most.
 
 **Upload Page**
+   * Users can simply drag and drop files to this page and they'll be uploaded to their account. From there, users can decide what files are publicly displayed on their profile and which are kept private.
 
 **Playlists Page**
 
