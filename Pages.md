@@ -33,6 +33,22 @@
 **Messages**
    * Messaging comes in the form of a dropdown and is attached to the Header Navbar (inbox icon). This feature is similar to an instant messaging platform and it feels just like a mobile app; users are able to quickly message each other, send files, and have group chats.
 
+**Dashboard Page**
+
+**Upload Page**
+
+**Playlists Page**
+
+**Connections Page**
+
+**Groups Page**
+
+**Settings Page**
+   * Add/Edit Avatar, Username, Email, Password, Name, Bio, Account Type, Location, etc...
+   * Adjust Notification Settings
+   * Adjust Profile Design
+   * Add/Edit Connected Services (Google, Twitter, Soundcloud, YouTube, Vimeo, and Facebook)
+
 **About Page**
    * Tagline explaining Marid
    * Team Details
@@ -71,9 +87,3 @@
       * “Recommend” a user: recommend one user to another - for example, if you believe an artist and producer would be a great match for collaboration - you can recommend them
 
 _*Marid will not have public following/follower counts on profiles; however, users are able to communicate with each other internally.*_
-
-**Settings Page**
-   * Add/Edit Avatar, Username, Email, Password, Name, Bio, Account Type, Location, etc...
-   * Adjust Notification Settings
-   * Adjust Profile Design
-   * Add/Edit Connected Services (Google, Twitter, Soundcloud, YouTube, Vimeo, and Facebook)
