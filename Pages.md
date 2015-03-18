@@ -26,6 +26,9 @@
 **Sign In**
    * Overlay, Dropdown, or Sign In Page for users to sign in
 
+**Notifications**
+   * Notifications Dropdown attached to Header Navbar.
+
 **About Page**
    * Tagline explaining Marid
    * Team Details
