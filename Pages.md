@@ -40,8 +40,10 @@
    * Users can simply drag and drop files to this page and they'll be uploaded to their account. From there, users can pick which files are publicly displayed on their profile and which are kept private.
 
 **Playlists Page**
+   * Users can create and name their own playlists.
 
 **Connections Page**
+   * Users can view their connections (friends) list, view some details about their connections, and quickly contact them.
 
 **Groups Page**
 
