@@ -13,7 +13,7 @@
 * Auto-suggest, Auto-complete, and Auto-results / Instant Display
 
 **Sign Up**
-* Social Login: Google, Facebook, Twitter, and Soundcloud via Third-Party Authentication Service.
+* Social Login: Google, Facebook, Twitter, and Soundcloud via Third-Party Authentication Service (PassportJS, OpenID, OAuth, ?).
 
 * Email:
       * Email Address
